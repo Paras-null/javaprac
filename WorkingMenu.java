@@ -40,19 +40,19 @@ public class WorkingMenu extends JFrame implements ActionListener {
     public void actionPerformed(ActionEvent e){
         String choice=e.getActionCommand();
         switch(choice){
-            case "Select All":
+            case "select all":
                 t.selectAll();
                 break;
 
-            case "Copy":
+            case "copy":
                 t.copy();
                 break;
 
-            case "Cut":
+            case "cut":
                 t.cut();
                 break;
 
-            case "Paste":
+            case "paste":
                 t.paste();
                 break;
 
