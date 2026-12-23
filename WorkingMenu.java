@@ -10,7 +10,7 @@ public class WorkingMenu extends JFrame implements ActionListener {
     public WorkingMenu(){
         setSize(500,500);
         setLayout(new FlowLayout());
-        t=new JTextArea();
+        t=new JTextArea(20,40);
         add(t);
         mb=new JMenuBar();
         setJMenuBar(mb);
@@ -32,8 +32,8 @@ public class WorkingMenu extends JFrame implements ActionListener {
         cp.addActionListener(this);
         paste.addActionListener(this);
         exit.addActionListener(this);
-        setVisible(true);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setVisible(true);
         
     }
 
